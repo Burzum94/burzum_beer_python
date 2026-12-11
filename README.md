@@ -100,8 +100,6 @@ Burzum_Beer_Python/
 
 ### 🔀 1. Diagrama de Flujo Principal del Sistema (Renderizado en GitHub con Mermaid)
 
-> *GitHub renderizará este bloque directamente como un gráfico vectorial interactivo:*
-
 ```mermaid
 flowchart TD
     %% Estilos de Nodos
